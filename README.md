@@ -1,6 +1,6 @@
 # OpsDesk — Operations Command Centre
 
-**Potens Frontend Intern Take-Home · Q2 · Operations Cockpit Dashboard**
+**Operations Cockpit Dashboard**
 
 ---
 
